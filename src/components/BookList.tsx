@@ -17,7 +17,7 @@ export function BookList({ books, onDelete, onToggle }: Props) {
     <ul>
       {books.map((book) => (
         <BookItem
-          key={book._id}
+          key={book.id}
           book={book}
           onDelete={onDelete}
           onToggle={onToggle}

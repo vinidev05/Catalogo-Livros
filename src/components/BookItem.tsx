@@ -8,7 +8,7 @@ interface Props {
 
 export function BookItem({ book, onDelete, onToggle }: Props) {
 
-  if (!book._id) return null
+  if (!book.id) return null
 
   return (
     <li>
@@ -18,7 +18,7 @@ export function BookItem({ book, onDelete, onToggle }: Props) {
         Alterar Status
       </button>
 
-      <button onClick={() => onDelete(book._id!)}>
+      <button onClick={() => onDelete(book.id!)}>
         Remover
       </button>
     </li>
